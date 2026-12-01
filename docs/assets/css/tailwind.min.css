@@ -476,6 +476,9 @@
   .min-h-\[110px\] {
     min-height: 110px;
   }
+  .min-h-\[130px\] {
+    min-height: 130px;
+  }
   .min-h-\[220px\] {
     min-height: 220px;
   }
@@ -1653,6 +1656,72 @@
       color: var(--white);
     }
   }
+  .max-sm\:inset-y-0 {
+    @media (width < 40rem) {
+      inset-block: calc(var(--spacing) * 0);
+    }
+  }
+  .max-sm\:top-\[calc\(100\%-220px\)\] {
+    @media (width < 40rem) {
+      top: calc(100% - 220px);
+    }
+  }
+  .max-sm\:-right-\[5\%\] {
+    @media (width < 40rem) {
+      right: calc(5% * -1);
+    }
+  }
+  .max-sm\:right-0 {
+    @media (width < 40rem) {
+      right: calc(var(--spacing) * 0);
+    }
+  }
+  .max-sm\:left-auto {
+    @media (width < 40rem) {
+      left: auto;
+    }
+  }
+  .max-sm\:flex {
+    @media (width < 40rem) {
+      display: flex;
+    }
+  }
+  .max-sm\:w-\[42\%\] {
+    @media (width < 40rem) {
+      width: 42%;
+    }
+  }
+  .max-sm\:w-\[58\%\] {
+    @media (width < 40rem) {
+      width: 58%;
+    }
+  }
+  .max-sm\:w-full {
+    @media (width < 40rem) {
+      width: 100%;
+    }
+  }
+  .max-sm\:max-w-\[56\%\] {
+    @media (width < 40rem) {
+      max-width: 56%;
+    }
+  }
+  .max-sm\:max-w-\[160px\] {
+    @media (width < 40rem) {
+      max-width: 160px;
+    }
+  }
+  .max-sm\:items-center {
+    @media (width < 40rem) {
+      align-items: center;
+    }
+  }
+  .max-sm\:text-base {
+    @media (width < 40rem) {
+      font-size: var(--text-base);
+      line-height: var(--tw-leading, var(--text-base--line-height));
+    }
+  }
   .min-\[400px\]\:max-md\:first\:pr-22\.5 {
     @media (width >= 400px) {
       @media (width < 48rem) {
@@ -1660,6 +1729,11 @@
           padding-right: calc(var(--spacing) * 22.5);
         }
       }
+    }
+  }
+  .sm\:min-h-\[220px\] {
+    @media (width >= 40rem) {
+      min-height: 220px;
     }
   }
   .sm\:basis-1\/2 {
