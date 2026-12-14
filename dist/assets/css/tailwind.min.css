@@ -215,6 +215,9 @@
   .pointer-events-none {
     pointer-events: none;
   }
+  .visible {
+    visibility: visible;
+  }
   .sr-only {
     position: absolute;
     width: 1px;
@@ -259,8 +262,20 @@
   .top-\[50px\] {
     top: 50px;
   }
+  .top-\[calc\(50\%\+20px\)\] {
+    top: calc(50% + 20px);
+  }
   .top-full {
     top: 100%;
+  }
+  .-right-\[161\.83px\] {
+    right: calc(161.83px * -1);
+  }
+  .-right-\[172\.55px\] {
+    right: calc(172.55px * -1);
+  }
+  .-right-\[174\.19px\] {
+    right: calc(174.19px * -1);
   }
   .right-0 {
     right: calc(var(--spacing) * 0);
@@ -273,6 +288,15 @@
   }
   .right-\[15\%\] {
     right: 15%;
+  }
+  .-bottom-\[121\.5px\] {
+    bottom: calc(121.5px * -1);
+  }
+  .-bottom-\[225\.03px\] {
+    bottom: calc(225.03px * -1);
+  }
+  .-bottom-\[290\.06px\] {
+    bottom: calc(290.06px * -1);
   }
   .bottom-0 {
     bottom: calc(var(--spacing) * 0);
@@ -303,6 +327,9 @@
   }
   .left-\[55\%\] {
     left: 55%;
+  }
+  .left-\[calc\(50\%\+0\.5px\)\] {
+    left: calc(50% + 0.5px);
   }
   .-z-1 {
     z-index: calc(1 * -1);
@@ -416,6 +443,10 @@
     width: 65px;
     height: 65px;
   }
+  .size-\[399px\] {
+    width: 399px;
+    height: 399px;
+  }
   .size-\[500px\] {
     width: 500px;
     height: 500px;
@@ -445,6 +476,15 @@
   }
   .h-\[300px\] {
     height: 300px;
+  }
+  .h-\[304\.24px\] {
+    height: 304.24px;
+  }
+  .h-\[434\.04px\] {
+    height: 434.04px;
+  }
+  .h-\[618px\] {
+    height: 618px;
   }
   .h-\[850px\] {
     height: 850px;
@@ -512,8 +552,17 @@
   .w-\[90px\] {
     width: 90px;
   }
+  .w-\[456\.35px\] {
+    width: 456.35px;
+  }
   .w-\[500px\] {
     width: 500px;
+  }
+  .w-\[600\.66px\] {
+    width: 600.66px;
+  }
+  .w-\[925px\] {
+    width: 925px;
   }
   .w-\[1250px\] {
     width: 1250px;
@@ -562,6 +611,9 @@
   }
   .max-w-\[900px\] {
     max-width: 900px;
+  }
+  .max-w-none {
+    max-width: none;
   }
   .min-w-0 {
     min-width: calc(var(--spacing) * 0);
@@ -678,6 +730,9 @@
   .translate-y-\[-220px\] {
     --tw-translate-y: -220px;
     translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .rotate-\[27\.01deg\] {
+    rotate: 27.01deg;
   }
   .transform {
     transform: var(--tw-rotate-x,) var(--tw-rotate-y,) var(--tw-rotate-z,) var(--tw-skew-x,) var(--tw-skew-y,);
@@ -1629,12 +1684,6 @@
   .max-md\:w-full {
     @media (width < 48rem) {
       width: 100%;
-    }
-  }
-  .max-md\:translate-y-\[100px\] {
-    @media (width < 48rem) {
-      --tw-translate-y: 100px;
-      translate: var(--tw-translate-x) var(--tw-translate-y);
     }
   }
   .max-md\:grid-cols-\[110px_1fr\] {
