@@ -1631,6 +1631,12 @@
       width: 100%;
     }
   }
+  .max-md\:translate-y-\[100px\] {
+    @media (width < 48rem) {
+      --tw-translate-y: 100px;
+      translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+  }
   .max-md\:grid-cols-\[110px_1fr\] {
     @media (width < 48rem) {
       grid-template-columns: 110px 1fr;
@@ -1639,6 +1645,11 @@
   .max-md\:gap-1\.25 {
     @media (width < 48rem) {
       gap: calc(var(--spacing) * 1.25);
+    }
+  }
+  .max-md\:bg-blue-dark {
+    @media (width < 48rem) {
+      background-color: var(--blue-dark);
     }
   }
   .max-md\:px-0 {
